@@ -1,0 +1,7 @@
+<manifest>
+
+    <remote name = "github"
+            fetch = "https://github.com/xiuxian-123/" />
+
+    <default revision = "main"
+             remote = "">
