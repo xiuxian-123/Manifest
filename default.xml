@@ -1,7 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
 <manifest>
 
     <remote name = "github"
             fetch = "https://github.com/xiuxian-123/" />
 
-    <default revision = "main"
-             remote = "">
+    <default revision = "main" remote = "origin" sync-j"4" />
+    <project path="my_c_test" name="test/c_test" reision"main" />
+    <project path="my_net_test" name="test/net_test" reision"main" />
+    <project path="my_uart_test" name="test/uart_test" reision"main" />
+</manifest>
